@@ -80,7 +80,7 @@ async def process_name(message: Message, state: FSMContext):
         return
     await state.update_data(name=message.text)
     await state.set_state(Questionnaire.age)
-    await message.answer("<b>2/8.</b> Ваш <b>возраст</b> <i>(берем с 13+)</i>:")
+    await message.answer("<b>2/8.</b> Ваш <b>возраст</b> <i>(берем с 14+)</i>:")
 
 @dp.message(Questionnaire.age)
 async def process_age(message: Message, state: FSMContext):
